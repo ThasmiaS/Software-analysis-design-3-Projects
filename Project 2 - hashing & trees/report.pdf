@@ -1,0 +1,13 @@
+    This project storing library catalogue uses a self-balancing AVL tree. 
+    This means that after deletion or insertions of items, the balances its nodes by key or title of the book.
+    Here each AVL tree node stores a key value pair.  
+    
+    
+    It is integrated with a hashtable by giving each key or book title a index using a hash function.
+    The key is then stored in its respective bucket. Difference keys may map to the same bucket causing collision.
+    This is where an AVL tree comes in where key value pairs are stored in a node.
+    Each bucket has one tree and so if multiple keys hash to the same bucket they get inserted into the same tree.
+    Inserting and deleting keys from the catalogue only means deleting or inserting nodes of the AVL tree, which rebalances if there are multiple nodes or collision.
+
+    This hashtable data structure allows for search, insertion, deletion of keys to be close to be O(1) if there's minimal collision.
+    A larger AVL tree with atleast 1 node when there are more collisions causes the search within the tree to be close to O(log n)
